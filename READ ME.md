@@ -51,6 +51,10 @@ Student records are stored in a JSON file named `students.json`.
 - Database integration.
 - PDF report generation.
 - More detailed performance analytics.
+- 
+## Project Screenshot
+
+![Student Performance Tracker](student_tracker.png)
 
 ## 8. Conclusion
 The Student Performance Tracker demonstrates the practical use of Python programming, functions, loops, conditional statements, file handling, JSON storage, and data visualisation.
